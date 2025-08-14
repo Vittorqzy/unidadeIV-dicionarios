@@ -1,0 +1,50 @@
+{
+    "Janeiro": {
+        "mediaCompra": 1.803,
+        "mediaVenda": 1.805
+    },
+    "Fevereiro": {
+        "mediaCompra": 1.774,
+        "mediaVenda": 1.777
+    },
+    "Março": {
+        "mediaCompra": 1.74,
+        "mediaVenda": 1.742
+    },
+    "Abril": {
+        "mediaCompra": 1.767,
+        "mediaVenda": 1.769
+    },
+    "Maio": {
+        "mediaCompra": 1.827,
+        "mediaVenda": 1.829
+    },
+    "Junho": {
+        "mediaCompra": 1.807,
+        "mediaVenda": 1.809
+    },
+    "Julho": {
+        "mediaCompra": 1.797,
+        "mediaVenda": 1.799
+    },
+    "Agosto": {
+        "mediaCompra": 1.808,
+        "mediaVenda": 1.81
+    },
+    "Setembro": {
+        "mediaCompra": 1.838,
+        "mediaVenda": 1.84
+    },
+    "Outubro": {
+        "mediaCompra": 1.879,
+        "mediaVenda": 1.881
+    },
+    "Novembro": {
+        "mediaCompra": 1.948,
+        "mediaVenda": 1.95
+    },
+    "Dezembro": {
+        "mediaCompra": 1.962,
+        "mediaVenda": 1.965
+    }
+}

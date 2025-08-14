@@ -1,0 +1,430 @@
+[
+    {
+        "pesquisa": "star",
+        "resultados": [
+            {
+                "titulo": "Star Wars: Episode V - The Empire Strikes Back",
+                "ano": "1980",
+                "id": "tt0080684",
+                "avaliacaoImdb": "8.7",
+                "genero": "Action, Adventure, Fantasy",
+                "diretor": "Irvin Kershner",
+                "elenco": "Mark Hamill, Harrison Ford, Carrie Fisher",
+                "sinopse": "After the Empire overpowers the Rebel Alliance, Luke Skywalker begins training with Jedi Master Yoda, while Darth Vader and bounty hunter Boba Fett pursue his friends across the galaxy."
+            },
+            {
+                "titulo": "Star Wars: Episode IV - A New Hope",
+                "ano": "1977",
+                "id": "tt0076759",
+                "avaliacaoImdb": "8.6",
+                "genero": "Action, Adventure, Fantasy",
+                "diretor": "George Lucas",
+                "elenco": "Mark Hamill, Harrison Ford, Carrie Fisher",
+                "sinopse": "Luke Skywalker joins forces with a Jedi Knight, a cocky pilot, a Wookiee and two droids to save the galaxy from the Empire's world-destroying battle station, while also attempting to rescue Princess Leia from the mysterious Darth ..."
+            },
+            {
+                "titulo": "Star Wars: Episode VI - Return of the Jedi",
+                "ano": "1983",
+                "id": "tt0086190",
+                "avaliacaoImdb": "8.3",
+                "genero": "Action, Adventure, Fantasy",
+                "diretor": "Richard Marquand",
+                "elenco": "Mark Hamill, Harrison Ford, Carrie Fisher",
+                "sinopse": "After rescuing Han Solo from Jabba the Hutt, the Rebel Alliance attempts to destroy the second Death Star while Luke struggles to help Darth Vader back from the dark side."
+            },
+            {
+                "titulo": "Star Trek",
+                "ano": "2009",
+                "id": "tt0796366",
+                "avaliacaoImdb": "7.9",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "J.J. Abrams",
+                "elenco": "Chris Pine, Zachary Quinto, Simon Pegg",
+                "sinopse": "The brash James T. Kirk tries to live up to his father's legacy with Mr. Spock keeping him in check as a vengeful Romulan from the future creates black holes to destroy the Federation one planet at a time."
+            },
+            {
+                "titulo": "Star Wars: Episode VII - The Force Awakens",
+                "ano": "2015",
+                "id": "tt2488496",
+                "avaliacaoImdb": "7.8",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "J.J. Abrams",
+                "elenco": "Daisy Ridley, John Boyega, Oscar Isaac",
+                "sinopse": "As a new threat to the galaxy rises, Rey, a desert scavenger, and Finn, an ex-stormtrooper, must join Han Solo and Chewbacca to search for the one hope of restoring peace."
+            },
+            {
+                "titulo": "Rogue One: A Star Wars Story",
+                "ano": "2016",
+                "id": "tt3748528",
+                "avaliacaoImdb": "7.8",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "Gareth Edwards",
+                "elenco": "Felicity Jones, Diego Luna, Alan Tudyk",
+                "sinopse": "In a time of conflict, a group of unlikely heroes band together on a mission to steal the plans to the Death Star, the Empire's ultimate weapon of destruction."
+            },
+            {
+                "titulo": "Star Wars: Episode III - Revenge of the Sith",
+                "ano": "2005",
+                "id": "tt0121766",
+                "avaliacaoImdb": "7.6",
+                "genero": "Action, Adventure, Fantasy",
+                "diretor": "George Lucas",
+                "elenco": "Hayden Christensen, Natalie Portman, Ewan McGregor",
+                "sinopse": "As the Clone Wars nears its end, Obi-Wan Kenobi pursues a new threat, while Anakin Skywalker is lured by Chancellor Palpatine into a sinister plot for galactic domination."
+            },
+            {
+                "titulo": "Star Wars: Episode VIII - The Last Jedi",
+                "ano": "2017",
+                "id": "tt2527336",
+                "avaliacaoImdb": "6.9",
+                "genero": "Action, Adventure, Fantasy",
+                "diretor": "Rian Johnson",
+                "elenco": "Daisy Ridley, John Boyega, Mark Hamill",
+                "sinopse": "Rey develops her abilities with the help of Luke Skywalker as the Resistance prepares for battle against the First Order."
+            },
+            {
+                "titulo": "Star Wars: Episode II - Attack of the Clones",
+                "ano": "2002",
+                "id": "tt0121765",
+                "avaliacaoImdb": "6.6",
+                "genero": "Action, Adventure, Fantasy",
+                "diretor": "George Lucas",
+                "elenco": "Hayden Christensen, Natalie Portman, Ewan McGregor",
+                "sinopse": "Ten years after initially meeting, Anakin Skywalker shares a forbidden romance with Padmé Amidala, while Obi-Wan Kenobi discovers a secret clone army crafted for the Jedi."
+            },
+            {
+                "titulo": "Star Wars: Episode I - The Phantom Menace",
+                "ano": "1999",
+                "id": "tt0120915",
+                "avaliacaoImdb": "6.5",
+                "genero": "Action, Adventure, Fantasy",
+                "diretor": "George Lucas",
+                "elenco": "Ewan McGregor, Liam Neeson, Natalie Portman",
+                "sinopse": "Two Jedi escape a hostile blockade to find allies and come across a young boy who may bring balance to the Force, but the long-dormant Sith resurface to claim their former glory."
+            }
+        ]
+    },
+    {
+        "pesquisa": "teen titans",
+        "resultados": [
+            {
+                "titulo": "Teen Titans",
+                "ano": "2003–2006",
+                "id": "tt0343314",
+                "avaliacaoImdb": "7.9",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "N/A",
+                "elenco": "Hynden Walch, Greg Cipes, Scott Menville",
+                "sinopse": "A team of five teenaged superheroes save the world from many villains around their city while experiencing things normal teens face."
+            },
+            {
+                "titulo": "New Teen Titans",
+                "ano": "2011–2012",
+                "id": "tt2263761",
+                "avaliacaoImdb": "7.5",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "N/A",
+                "elenco": "Greg Cipes, Tara Strong, Khary Payton",
+                "sinopse": "The adventures of the teenage superhero team, Teen Titans."
+            },
+            {
+                "titulo": "Justice League vs. Teen Titans",
+                "ano": "2016",
+                "id": "tt5091548",
+                "avaliacaoImdb": "7.0",
+                "genero": "Animation, Action, Adventure, Comedy, Family, Fantasy, Sci-Fi",
+                "diretor": "Sam Liu",
+                "elenco": "Rosario Dawson, Christopher Gorham, Shemar Moore, Jerry O'Connell",
+                "sinopse": "Robin is sent to work with the Teen Titans after his volatile behavior botches a Justice League mission. The Titans must then face Trigon after he possesses the League and threatens to conquer the world."
+            },
+            {
+                "titulo": "Teen Titans: The Judas Contract",
+                "ano": "2017",
+                "id": "tt6315800",
+                "avaliacaoImdb": "7.0",
+                "genero": "Animation, Action, Adventure, Drama, Family, Fantasy, Sci-Fi",
+                "diretor": "Sam Liu",
+                "elenco": "Stuart Allan, Jake T. Austin, Taissa Farmiga, Sean Maher",
+                "sinopse": "A group of teen super heroes grow up together, fighting evil in their city."
+            },
+            {
+                "titulo": "Teen Titans: Trouble in Tokyo",
+                "ano": "2006",
+                "id": "tt0816671",
+                "avaliacaoImdb": "7.0",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "Michael Chang, Heather A. Maxwell, Matt Youngberg",
+                "elenco": "Greg Cipes, Scott Menville, Khary Payton",
+                "sinopse": "After a battle with a high-tech villain, the Teen Titans travel to the city of Tokyo where they find themselves embroiled in a conflict with an ancient enemy."
+            },
+            {
+                "titulo": "Teen Titans Go! Vs. Teen Titans",
+                "ano": "2019",
+                "id": "tt10548944",
+                "avaliacaoImdb": "6.9",
+                "genero": "Animation, Action, Adventure, Comedy, Family, Fantasy, Sci-Fi",
+                "diretor": "Jeff Mednikow",
+                "elenco": "Greg Cipes, Rhys Darby, Grey Griffin, Sean Maher",
+                "sinopse": "The comedic Teen Titans of Teen Titans Go. Take on their serious counterparts when villains from each of their worlds team up to pit the two Titan teams against each other."
+            },
+            {
+                "titulo": "Teen Titans GO! To the Movies",
+                "ano": "2018",
+                "id": "tt7424200",
+                "avaliacaoImdb": "6.7",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "Aaron Horvath, Peter Rida Michail",
+                "elenco": "Greg Cipes, Scott Menville, Khary Payton",
+                "sinopse": "A villain's maniacal plan for world domination gets in the way of the Teen Titans' dream of superhero stardom in Hollywood."
+            },
+            {
+                "titulo": "Teen Titans Go!",
+                "ano": "2013–2025",
+                "id": "tt2771780",
+                "avaliacaoImdb": "5.7",
+                "genero": "Animation, Short, Action",
+                "diretor": "N/A",
+                "elenco": "Greg Cipes, Scott Menville, Khary Payton",
+                "sinopse": "Superhero roommates Robin, Cyborg, Starfire, Raven and Beast Boy love saving the day, but what happens when they're done fighting crime?"
+            },
+            {
+                "titulo": "Teen Titans Go! & DC Super Hero Girls: Mayhem in the Multiverse",
+                "ano": "2022",
+                "id": "tt18250460",
+                "avaliacaoImdb": "5.3",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "Matt Peters, Katie Rice",
+                "elenco": "Kimberly Brooks, Greg Cipes, Keith Ferguson",
+                "sinopse": "Teen Titans and DC Super Hero Girls will reunite to combat Lex Luthor and his unified gang of DC Super-Villains."
+            },
+            {
+                "titulo": "Teen Titans Go! See Space Jam",
+                "ano": "2021",
+                "id": "tt14851194",
+                "avaliacaoImdb": "4.6",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "Peter Rida Michail",
+                "elenco": "Greg Cipes, Scott Menville, Khary Payton",
+                "sinopse": "The Teen Titans are visited by the Nerdlucks, the iconic Space Jam (1996) villains. Astonished to discover his fellow Titans have never seen the movie, Cyborg organizes an exclusive watch party."
+            }
+        ]
+    },
+    {
+        "pesquisa": "batman",
+        "resultados": [
+            {
+                "titulo": "Batman: The Animated Series",
+                "ano": "1992–1995",
+                "id": "tt0103359",
+                "avaliacaoImdb": "9.0",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "N/A",
+                "elenco": "Kevin Conroy, Loren Lester, Efrem Zimbalist Jr.",
+                "sinopse": "Billionaire Bruce Wayne secretly operates as Batman, a vigilante who battles a rouges' gallery of criminals and supervillains in Gotham City with the aid of various sidekicks and allies."
+            },
+            {
+                "titulo": "Batman Begins",
+                "ano": "2005",
+                "id": "tt0372784",
+                "avaliacaoImdb": "8.2",
+                "genero": "Action, Crime, Drama",
+                "diretor": "Christopher Nolan",
+                "elenco": "Christian Bale, Michael Caine, Ken Watanabe",
+                "sinopse": "After witnessing his parents' death, billionaire Bruce Wayne learns the art of fighting to confront injustice. When he returns to Gotham as Batman, he must stop a secret society that intends to destroy the city."
+            },
+            {
+                "titulo": "The Batman",
+                "ano": "2022",
+                "id": "tt1877830",
+                "avaliacaoImdb": "7.8",
+                "genero": "Action, Crime, Drama",
+                "diretor": "Matt Reeves",
+                "elenco": "Robert Pattinson, Zoë Kravitz, Jeffrey Wright",
+                "sinopse": "When a sadistic serial killer begins murdering key political figures in Gotham, the Batman is forced to investigate the city's hidden corruption and question his family's involvement."
+            },
+            {
+                "titulo": "Batman",
+                "ano": "1989",
+                "id": "tt0096895",
+                "avaliacaoImdb": "7.5",
+                "genero": "Action, Adventure",
+                "diretor": "Tim Burton",
+                "elenco": "Michael Keaton, Jack Nicholson, Kim Basinger",
+                "sinopse": "The Dark Knight of Gotham City begins his war on crime with his first major enemy being Jack Napier, a criminal who becomes the clownishly homicidal Joker."
+            },
+            {
+                "titulo": "The Lego Batman Movie",
+                "ano": "2017",
+                "id": "tt4116284",
+                "avaliacaoImdb": "7.3",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "Chris McKay",
+                "elenco": "Will Arnett, Michael Cera, Rosario Dawson",
+                "sinopse": "A cooler-than-ever Bruce Wayne must deal with the usual suspects as they plan to rule Gotham City, while discovering that he has accidentally adopted a teenage orphan who wishes to become his sidekick."
+            },
+            {
+                "titulo": "Batman v Superman: Dawn of Justice (Ultimate Edition)",
+                "ano": "2016",
+                "id": "tt18689424",
+                "avaliacaoImdb": "7.2",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "Zack Snyder",
+                "elenco": "Amy Adams, Ben Affleck, Henry Cavill",
+                "sinopse": "Batman is manipulated by Lex Luthor to fear Superman. Superman´s existence is meanwhile dividing the world and he is framed for murder during an international crisis. The heroes clash and force the neutral Wonder Woman to reemerge."
+            },
+            {
+                "titulo": "Batman Returns",
+                "ano": "1992",
+                "id": "tt0103776",
+                "avaliacaoImdb": "7.1",
+                "genero": "Action, Crime, Fantasy",
+                "diretor": "Tim Burton",
+                "elenco": "Michael Keaton, Danny DeVito, Michelle Pfeiffer",
+                "sinopse": "While Batman deals with a deformed man calling himself the Penguin wreaking havoc across Gotham with the help of a cruel businessman, a female employee of the latter becomes the Catwoman with her own vendetta."
+            },
+            {
+                "titulo": "Batman v Superman: Dawn of Justice",
+                "ano": "2016",
+                "id": "tt2975590",
+                "avaliacaoImdb": "6.4",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "Zack Snyder",
+                "elenco": "Ben Affleck, Henry Cavill, Amy Adams",
+                "sinopse": "Batman is manipulated by Lex Luthor to fear Superman. Superman´s existence is meanwhile dividing the world and he is framed for murder during an international crisis. The heroes clash and force the neutral Wonder Woman to reemerge."
+            },
+            {
+                "titulo": "Batman Forever",
+                "ano": "1995",
+                "id": "tt0112462",
+                "avaliacaoImdb": "5.4",
+                "genero": "Action, Adventure",
+                "diretor": "Joel Schumacher",
+                "elenco": "Val Kilmer, Tommy Lee Jones, Jim Carrey",
+                "sinopse": "Batman must battle former district attorney Harvey Dent, who is now Two-Face and Edward Nygma, The Riddler with help from an amorous psychologist and a young circus acrobat who becomes his sidekick, Robin."
+            },
+            {
+                "titulo": "Batman & Robin",
+                "ano": "1997",
+                "id": "tt0118688",
+                "avaliacaoImdb": "3.8",
+                "genero": "Action, Sci-Fi",
+                "diretor": "Joel Schumacher",
+                "elenco": "Arnold Schwarzenegger, George Clooney, Chris O'Donnell",
+                "sinopse": "Batman and Robin try to keep their relationship together even as they must stop Mr. Freeze and Poison Ivy from freezing Gotham City."
+            }
+        ]
+    },
+    {
+        "pesquisa": "2",
+        "resultados": []
+    },
+    {
+        "pesquisa": "spider-man",
+        "resultados": [
+            {
+                "titulo": "Spider-Man: Across the Spider-Verse",
+                "ano": "2023",
+                "id": "tt9362722",
+                "avaliacaoImdb": "8.5",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+                "elenco": "Shameik Moore, Hailee Steinfeld, Brian Tyree Henry",
+                "sinopse": "Traveling across the multiverse, Miles Morales meets a new team of Spider-People, made up of heroes from different dimensions. But when the heroes clash over how to deal with a new threat, Miles finds himself at a crossroads."
+            },
+            {
+                "titulo": "Spider-Man: Into the Spider-Verse",
+                "ano": "2018",
+                "id": "tt4633694",
+                "avaliacaoImdb": "8.4",
+                "genero": "Animation, Action, Adventure",
+                "diretor": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
+                "elenco": "Shameik Moore, Jake Johnson, Hailee Steinfeld",
+                "sinopse": "Teen Miles Morales becomes the Spider-Man of his universe and must join with five spider-powered individuals from other dimensions to stop a threat for all realities."
+            },
+            {
+                "titulo": "Spider-Man: No Way Home",
+                "ano": "2021",
+                "id": "tt10872600",
+                "avaliacaoImdb": "8.2",
+                "genero": "Action, Adventure, Fantasy",
+                "diretor": "Jon Watts",
+                "elenco": "Tom Holland, Zendaya, Benedict Cumberbatch",
+                "sinopse": "With Spider-Man's identity now revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear."
+            },
+            {
+                "titulo": "Spider-Man 2",
+                "ano": "2004",
+                "id": "tt0316654",
+                "avaliacaoImdb": "7.5",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "Sam Raimi",
+                "elenco": "Tobey Maguire, Kirsten Dunst, Alfred Molina",
+                "sinopse": "Peter Parker is beset with troubles in his failing personal life as he battles a former brilliant scientist named Otto Octavius."
+            },
+            {
+                "titulo": "Spider-Man",
+                "ano": "2002",
+                "id": "tt0145487",
+                "avaliacaoImdb": "7.4",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "Sam Raimi",
+                "elenco": "Tobey Maguire, Kirsten Dunst, Willem Dafoe",
+                "sinopse": "After being bitten by a genetically-modified spider, a shy teenager gains spider-like abilities that he uses to fight injustice as a masked superhero and face a vengeful enemy."
+            },
+            {
+                "titulo": "Spider-Man: Homecoming",
+                "ano": "2017",
+                "id": "tt2250912",
+                "avaliacaoImdb": "7.4",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "Jon Watts",
+                "elenco": "Tom Holland, Michael Keaton, Robert Downey Jr.",
+                "sinopse": "Peter Parker tries to stop Adrian 'The Vulture' Toomes from selling weapons made with advanced Chitauri technology while trying to balance his life as an ordinary high school student."
+            },
+            {
+                "titulo": "Spider-Man: Far from Home",
+                "ano": "2019",
+                "id": "tt6320628",
+                "avaliacaoImdb": "7.4",
+                "genero": "Action, Adventure, Comedy",
+                "diretor": "Jon Watts",
+                "elenco": "Tom Holland, Samuel L. Jackson, Jake Gyllenhaal",
+                "sinopse": "Peter Parker, the beloved superhero Spider-Man, faces four destructive elemental monsters while on holiday in Europe. Soon, he receives help from Mysterio, a fellow hero with mysterious origins."
+            },
+            {
+                "titulo": "The Amazing Spider-Man",
+                "ano": "2012",
+                "id": "tt0948470",
+                "avaliacaoImdb": "6.9",
+                "genero": "Action, Sci-Fi",
+                "diretor": "Marc Webb",
+                "elenco": "Andrew Garfield, Emma Stone, Rhys Ifans",
+                "sinopse": "After Peter Parker is bitten by a genetically altered spider, he gains newfound, spider-like powers and ventures out to save the city from the machinations of a mysterious reptilian foe."
+            },
+            {
+                "titulo": "The Amazing Spider-Man 2",
+                "ano": "2014",
+                "id": "tt1872181",
+                "avaliacaoImdb": "6.6",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "Marc Webb",
+                "elenco": "Andrew Garfield, Emma Stone, Jamie Foxx",
+                "sinopse": "When New York is put under siege by Oscorp, it is up to Spider-Man to save the city he swore to protect as well as his loved ones."
+            },
+            {
+                "titulo": "Spider-Man 3",
+                "ano": "2007",
+                "id": "tt0413300",
+                "avaliacaoImdb": "6.3",
+                "genero": "Action, Adventure, Sci-Fi",
+                "diretor": "Sam Raimi",
+                "elenco": "Tobey Maguire, Kirsten Dunst, Topher Grace",
+                "sinopse": "A strange black entity from another world bonds with Peter Parker and causes inner turmoil as he contends with new villains, temptations, and revenge."
+            }
+        ]
+    },
+    {
+        "pesquisa": "& C:/Users/vitto/AppData/Local/Microsoft/WindowsApps/python3.11.exe c:/Users/vitto/github-classroom/IFRN-Alunos/unidade-iv-dicion-rios-e-udf-s-Vittorqzy/respostas/questão2/cartola.py",
+        "resultados": []
+    }
+]
